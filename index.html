@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NextGen - Future of Web Design</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">NextGen.</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn-primary">Get Started</a></li>
+      </ul>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-content">
+        <h1>Experience the <span class="gradient-text">Future</span> Today</h1>
+        <p>
+          Elevate your digital presence with cutting-edge design and
+          unparalleled performance.
+        </p>
+        <div class="hero-btns">
+          <a href="#features" class="btn-primary">Explore Features</a>
+          <a href="#about" class="btn-secondary">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card c1">
+          Valid <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="floating-card c2">Fast <i class="fas fa-bolt"></i></div>
+        <div class="blob"></div>
+      </div>
+    </header>
+
+    <section id="features" class="features">
+      <div class="section-header">
+        <h2>Why Choose Us?</h2>
+        <p>We deliver excellence in every pixel.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="icon-box"><i class="fas fa-rocket"></i></div>
+          <h3>Lightning Fast</h3>
+          <p>
+            Optimized for speed and performance, ensuring your users never wait.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-box"><i class="fas fa-paint-brush"></i></div>
+          <h3>Modern Design</h3>
+          <p>
+            Aesthetically pleasing interfaces that captivate and engage your
+            audience.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+          <h3>Secure Core</h3>
+          <p>
+            Built with security first, protecting your data and users at all
+            times.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>About Our Mission</h2>
+        <p>
+          We are a team of passionate creators dedicated to pushing the
+          boundaries of what is possible on the web. Our goal is to empower
+          businesses with tools that are as beautiful as they are functional.
+        </p>
+        <ul class="stats">
+          <li><strong>500+</strong> Projects</li>
+          <li><strong>98%</strong> Satisfaction</li>
+          <li><strong>24/7</strong> Support</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <!-- Placeholder for an image, using CSS gradient instead for standalone look -->
+        <div class="image-placeholder"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-container">
+        <h2>Get In Touch</h2>
+        <p>Ready to start your project? Send us a message.</p>
+        <form class="contact-form">
+          <div class="input-group">
+            <input type="text" required />
+            <label>Name</label>
+          </div>
+          <div class="input-group">
+            <input type="email" required />
+            <label>Email</label>
+          </div>
+          <div class="input-group">
+            <textarea required></textarea>
+            <label>Message</label>
+          </div>
+          <button type="submit" class="btn-primary btn-block">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">NextGen.</div>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="socials">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2024 NextGen Inc. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      // Simple script for sticky navbar and mobile menu (can be expanded)
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar");
+        navbar.classList.toggle("sticky", window.scrollY > 0);
+      });
+    </script>
+  </body>
+</html>
